@@ -1,0 +1,19 @@
+[project]
+name = "bad-faith-card"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Jingye Luo",email = "jingye.luo@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow (>=12.3.0,<13.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "bad_faith_card", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
